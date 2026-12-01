@@ -62,6 +62,18 @@ const transactionSubScenarios = [
   {
     name: 'CROSS_BORDER_REMITTANCE',
     description: 'International remittance between countries (inbound or outbound)'
+  },
+  {
+    name: 'GOVERNMENT_TO_PERSON_REFUND',
+    description: 'Refund payments from the government to citizens'
+  },
+  {
+    name: 'GOVERNMENT_TO_PERSON_SALARY',
+    description: 'Salary payments from the government to citizens'
+  },
+  {
+    name: 'GOVERNMENT_TO_PERSON_DISBURSE',
+    description: 'Pension, social benefit, and other payments from the government to citizens'
   }
 ]
 
