@@ -238,8 +238,8 @@ const processFxPositionPrepareBin = async (
 
         if (changePositions) {
           currentPosition = currentPosition.add(transferAmount)
-          availablePositionBasedOnLiquidityCover = availablePositionBasedOnLiquidityCover.add(transferAmount)
-          availablePositionBasedOnPayerLimit = availablePositionBasedOnPayerLimit.add(transferAmount)
+          availablePositionBasedOnLiquidityCover = availablePositionBasedOnLiquidityCover.subtract(transferAmount)
+          availablePositionBasedOnPayerLimit = availablePositionBasedOnPayerLimit.subtract(transferAmount)
           const participantPositionChange = {
             commitRequestId: fxTransfer.commitRequestId, // Need to delete this in bin processor while updating fxTransferStateChangeId
             fxTransferStateChangeId: null, // Need to update this in bin processor while executing queries
